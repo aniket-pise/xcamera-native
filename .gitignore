@@ -1,0 +1,32 @@
+# Build folders
+cmake-build-debug/
+build/
+
+# CMake temporary files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+*.cmake
+
+# Object files and executables
+*.o
+*.obj
+*.so
+*.a
+*.exe
+*.out
+*.dll
+*.dylib
+
+# IDE/editor files
+*.idea/
+*.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
